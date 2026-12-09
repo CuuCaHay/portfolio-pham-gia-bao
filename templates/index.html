@@ -3,42 +3,48 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portfolio | PHAM GIA BAO</title>
+  <meta name="description" content="Portfolio của Phạm Gia Bảo — Data Science, phân tích dữ liệu, QA và AI Video." data-en-content="Pham Gia Bao's portfolio — Data Science, data analytics, QA, and AI video.">
+  <meta name="theme-color" content="#f5f7f4">
+  <title>Phạm Gia Bảo — Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
-<body>
+<body class="light">
   <div class="bg-blur bg-blur-1"></div>
   <div class="bg-blur bg-blur-2"></div>
 
   <header class="header">
     <a href="#" class="logo">PHẠM GIA BẢO</a>
-    <nav class="nav">
-      <a href="#about">Giới thiệu</a>
-      <a href="#skills">Kỹ năng</a>
-      <a href="#projects">Dự án</a>
-      <a href="#certifications">Bằng cấp</a>
-      <a href="#experience">Kinh nghiệm</a>
-      <a href="#contact">Liên hệ</a>
+    <nav class="nav" aria-label="Điều hướng chính" data-en-aria-label="Main navigation">
+      <a href="#about" data-en="About">Giới thiệu</a>
+      <a href="#skills" data-en="Skills">Kỹ năng</a>
+      <a href="#projects" data-en="Projects">Dự án</a>
+      <a href="#ai-videos">AI Video</a>
+      <a href="#certifications" data-en="Certificates">Bằng cấp</a>
+      <a href="#experience" data-en="Experience">Kinh nghiệm</a>
+      <a href="#contact" data-en="Contact">Liên hệ</a>
     </nav>
-    <button id="themeToggle" class="theme-toggle" aria-label="Đổi giao diện">🌙</button>
+    <div class="header-controls">
+      <button id="languageToggle" class="language-toggle" type="button" aria-label="Chuyển sang tiếng Anh">EN</button>
+      <button id="themeToggle" class="theme-toggle" type="button" aria-label="Chuyển sang chế độ tối">🌙</button>
+    </div>
   </header>
 
   <main>
     <section class="hero reveal">
       <div class="hero-layout">
         <div class="hero-content">
-          <p class="badge">Portfolio 2026 | Data Science</p>
-          <h1>Xây dựng giải pháp dữ liệu <span>thực tiễn</span> và hiệu quả.</h1>
-          <p class="hero-desc">
+          <p class="badge"><span class="status-dot" aria-hidden="true"></span> Portfolio · Data &amp; AI</p>
+          <h1 data-en="Build practical &lt;span&gt;data solutions&lt;/span&gt; that deliver results.">Xây dựng giải pháp dữ liệu <span>thực tiễn</span> và hiệu quả.</h1>
+          <p class="hero-desc" data-en="I am a Data Science graduate with experience in Python, C#, SQL, Power BI, QA/QC, and Odoo. I have worked on data analytics, customer churn prediction, and distribution management projects.">
             Sinh viên Data Science có nền tảng Python, C#, SQL, Power BI, QA/QC và Odoo Basic.
             Đã tham gia dự án phân tích dữ liệu, dự đoán churn và hệ thống quản lý phân phối.
           </p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#projects">Xem dự án</a>
-            <a class="btn btn-ghost" href="#contact">Làm việc cùng tôi</a>
+            <a class="btn btn-primary" href="#projects" data-en="View projects">Xem dự án</a>
+            <a class="btn btn-ghost" href="#contact" data-en="Get in touch">Kết nối với tôi</a>
           </div>
         </div>
         <figure class="avatar-card">
@@ -47,6 +53,7 @@
               class="avatar-img avatar-img--dark"
               src="{{ url_for('static', filename='Image/AI.png') }}"
               alt="Ảnh chân dung 3x4 (giao diện tối)"
+              data-en-alt="Portrait photo for dark theme"
               width="280"
               height="373"
             >
@@ -54,6 +61,7 @@
               class="avatar-img avatar-img--light"
               src="{{ url_for('static', filename='Image/Avatar.png') }}"
               alt="Ảnh chân dung 3x4 (giao diện sáng)"
+              data-en-alt="Portrait photo for light theme"
               width="280"
               height="373"
             >
@@ -62,27 +70,27 @@
             Pham Gia Bao
           </figcaption>
           <a class="download-cv-btn" href="{{ url_for('download_cv') }}">
-            Tải CV
+            <span data-en="Download CV">Tải CV</span>
           </a>
         </figure>
       </div>
       <div class="stats">
         <div><strong>2021-2025</strong><span>Data Science</span></div>
-        <div><strong>3</strong><span>Dự án tiêu biểu</span></div>
-        <div><strong>4</strong><span>Kinh nghiệm thực tế</span></div>
+        <div><strong>3</strong><span data-en="Featured projects">Dự án tiêu biểu</span></div>
+        <div><strong>5</strong><span data-en="Professional experiences">Kinh nghiệm thực tế</span></div>
       </div>
     </section>
 
     <section id="about" class="section reveal">
-      <h2>Giới thiệu</h2>
+      <h2 data-en="About me">Giới thiệu</h2>
       <div class="glass-card">
-        <p>
+        <p data-en="Hello, I am &lt;strong&gt;Pham Gia Bao&lt;/strong&gt;. I graduated with a degree in &lt;strong&gt;Data Science&lt;/strong&gt; from &lt;strong&gt;University of Foreign Languages and Information Technology, Ho Chi Minh City&lt;/strong&gt;. I am interested in data analytics, QA/QC, and solving real-world business problems.">
           Xin chào, tôi là <strong>Phạm Gia Bảo</strong>. Tôi tốt nghiệp ngành
           <strong>Data Science</strong> tại
           <strong>University of Foreign Languages and Information Technology, Ho Chi Minh City</strong>.
           Tôi quan tâm đến phân tích dữ liệu, QA/QC và các bài toán thực tế cho doanh nghiệp.
         </p>
-        <p>
+        <p data-en="My background includes programming (Python, C#), quality assurance (QA/QC), basic ERP (Odoo), and data visualization with Power BI. I am looking for a &lt;strong&gt;Data Analyst, QA Intern, or full-time&lt;/strong&gt; opportunity where I can contribute to organizational growth.">
           Tôi có nền tảng lập trình (Python, C#), kiểm thử (QA/QC), ERP cơ bản (Odoo),
           và trực quan dữ liệu với Power BI. Tôi đang tìm kiếm cơ hội
           <strong>Data Analyst / QA Intern / Full-time</strong> để đóng góp vào tăng trưởng tổ chức.
@@ -91,7 +99,7 @@
     </section>
 
     <section id="skills" class="section reveal">
-      <h2>Kỹ năng nổi bật</h2>
+      <h2 data-en="Skills">Kỹ năng nổi bật</h2>
       <div class="skills-grid">
         <article class="skill-card">
           <h3>Technical Skills</h3>
@@ -99,7 +107,7 @@
         </article>
         <article class="skill-card">
           <h3>Data & Analytics</h3>
-          <p>Statistics, Machine Learning, Deep Learning, AI, phân tích doanh thu và hành vi khách hàng.</p>
+          <p data-en="Statistics, machine learning, deep learning, AI, revenue analysis, and customer behavior.">Statistics, Machine Learning, Deep Learning, AI, phân tích doanh thu và hành vi khách hàng.</p>
         </article>
         <article class="skill-card">
           <h3>Soft Skills</h3>
@@ -109,8 +117,8 @@
     </section>
 
     <section id="projects" class="section reveal">
-      <h2>Dự án tiêu biểu</h2>
-      <p class="projects-hint">Di chuột hoặc nhấn vào <strong>tên dự án</strong> để xem vai trò và chức năng nổi bật của tôi.</p>
+      <h2 data-en="Selected projects">Dự án tiêu biểu</h2>
+      <p class="projects-hint" data-en="Select a &lt;strong&gt;project title&lt;/strong&gt; to see my role and key contributions.">Nhấn vào <strong>tên dự án</strong> để xem vai trò và chức năng nổi bật của tôi.</p>
       <div class="projects-grid">
         <article class="project-card">
           <p class="tag">Distribution Management</p>
@@ -121,12 +129,12 @@
               </button>
             </h3>
             <div class="project-role-panel" id="project-role-milk" role="region" aria-labelledby="project-btn-milk">
-              <p><strong>Vai trò:</strong> Leader</p>
-              <p><strong>Chức năng nổi bật:</strong> Thu thập &amp; chuẩn hóa yêu cầu nghiệp vụ phân phối, phân công module Odoo và điều phối nhóm triển khai quy trình cung ứng trên hệ thống.</p>
+              <p><strong data-en="Role:">Vai trò:</strong> Leader</p>
+              <p data-en="&lt;strong&gt;Key contributions:&lt;/strong&gt; Gathered and standardized distribution requirements, assigned Odoo modules, and coordinated the team in implementing supply workflows."><strong>Chức năng nổi bật:</strong> Thu thập &amp; chuẩn hóa yêu cầu nghiệp vụ phân phối, phân công module Odoo và điều phối nhóm triển khai quy trình cung ứng trên hệ thống.</p>
             </div>
           </div>
-          <p>Phát triển hệ thống quản lý phân phối sữa giúp doanh nghiệp quản lý cung ứng và nguồn lực hiệu quả.</p>
-          <a href="#" aria-label="Milk Distribution Resource Management">Tools: Odoo →</a>
+          <p data-en="Developed a milk distribution management system to help the business manage supply and resources more effectively.">Phát triển hệ thống quản lý phân phối sữa giúp doanh nghiệp quản lý cung ứng và nguồn lực hiệu quả.</p>
+          <p class="project-tools"><span data-en="Tools">Công cụ</span> Odoo</p>
         </article>
         <article class="project-card">
           <p class="tag">Data Analysis</p>
@@ -137,12 +145,12 @@
               </button>
             </h3>
             <div class="project-role-panel" id="project-role-sales" role="region" aria-labelledby="project-btn-sales">
-              <p><strong>Vai trò:</strong> Leader</p>
-              <p><strong>Chức năng nổi bật:</strong> Thiết kế pipeline phân tích (ETL nhẹ, làm sạch dữ liệu), chọn bộ KPI và dẫn dắt nhóm rút ra insight phục vụ định hướng kinh doanh.</p>
+              <p><strong data-en="Role:">Vai trò:</strong> Leader</p>
+              <p data-en="&lt;strong&gt;Key contributions:&lt;/strong&gt; Designed a data analysis pipeline, cleaned data, selected KPIs, and led the team in deriving business insights."><strong>Chức năng nổi bật:</strong> Thiết kế pipeline phân tích (ETL nhẹ, làm sạch dữ liệu), chọn bộ KPI và dẫn dắt nhóm rút ra insight phục vụ định hướng kinh doanh.</p>
             </div>
           </div>
-          <p>Phân tích doanh thu theo khách hàng, sản phẩm và xu hướng bán hàng, đề xuất định hướng kinh doanh.</p>
-          <a href="#" aria-label="Sales Data Analysis">Tools: Python, Statistics, ML →</a>
+          <p data-en="Analyzed revenue by customer, product, and sales trends, then proposed data-informed business recommendations.">Phân tích doanh thu theo khách hàng, sản phẩm và xu hướng bán hàng, đề xuất định hướng kinh doanh.</p>
+          <p class="project-tools"><span data-en="Tools">Công cụ</span> Python · Statistics · ML</p>
         </article>
         <article class="project-card">
           <p class="tag">E-commerce Prediction</p>
@@ -153,91 +161,195 @@
               </button>
             </h3>
             <div class="project-role-panel" id="project-role-churn" role="region" aria-labelledby="project-btn-churn">
-              <p><strong>Vai trò:</strong> Leader</p>
-              <p><strong>Chức năng nổi bật:</strong> Định nghĩa mục tiêu &amp; nhãn churn, lựa chọn đặc trưng và mô hình ML, tổ chức đánh giá (train/validation) và trình bày kết quả dự đoán cho đội kinh doanh.</p>
+              <p><strong data-en="Role:">Vai trò:</strong> Leader</p>
+              <p data-en="&lt;strong&gt;Key contributions:&lt;/strong&gt; Defined churn objectives and labels, selected features and ML models, organized model evaluation, and presented predictions to the business team."><strong>Chức năng nổi bật:</strong> Định nghĩa mục tiêu &amp; nhãn churn, lựa chọn đặc trưng và mô hình ML, tổ chức đánh giá (train/validation) và trình bày kết quả dự đoán cho đội kinh doanh.</p>
             </div>
           </div>
-          <p>Phân tích yếu tố ảnh hưởng đến churn và đề xuất giải pháp giữ chân khách hàng cho tương lai.</p>
-          <a href="#" aria-label="Customer Churn Prediction">Tools: Python, Statistics, ML →</a>
+          <p data-en="Analyzed the factors that influence customer churn and proposed ways to improve retention.">Phân tích yếu tố ảnh hưởng đến churn và đề xuất giải pháp giữ chân khách hàng cho tương lai.</p>
+          <p class="project-tools"><span data-en="Tools">Công cụ</span> Python · Statistics · ML</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="ai-videos" class="section reveal">
+      <h2>AI Video Portfolio</h2>
+      <p class="ai-videos-lead" data-en="A selection of AI videos I created at &lt;strong&gt;SAYNAMA FOODS&lt;/strong&gt; — from concept and visuals to post-production for brand communications.">
+        Một số video AI tôi đã sản xuất tại <strong>SAYNAMA FOODS</strong> — concept, visual và hậu kỳ phục vụ truyền thông thương hiệu.
+      </p>
+      <div class="ai-videos-grid">
+        <article class="ai-video-card">
+          <div class="ai-video-embed">
+            <iframe
+              src="https://drive.google.com/file/d/1S9t8Kw32yH_P_fpzJZFX_1p03bpGpMvs/preview"
+              title="Hào Môn — Lửa &amp; Tình Yêu, Tập 1"
+              data-en-title="Hào Môn — Lửa &amp; Tình Yêu, Episode 1"
+              allow="autoplay; encrypted-media"
+              allowfullscreen
+              loading="lazy"
+            ></iframe>
+          </div>
+          <div class="ai-video-body">
+            <p class="tag">AI Video</p>
+            <h3 data-en="Hào Môn — Lửa &amp; Tình Yêu · Episode 1">Hào Môn — Lửa &amp; Tình Yêu · Tập 1</h3>
+            <p data-en="Episode 1 of the Hào Môn — Lửa &amp; Tình Yêu series.">Tập 1 của series Hào Môn — Lửa &amp; Tình Yêu.</p>
+            <a href="https://drive.google.com/file/d/1S9t8Kw32yH_P_fpzJZFX_1p03bpGpMvs/view?usp=drive_link" target="_blank" rel="noopener noreferrer" data-en="Open on Google Drive →">Mở trên Google Drive →</a>
+          </div>
+        </article>
+        <article class="ai-video-card">
+          <div class="ai-video-embed">
+            <iframe
+              src="https://drive.google.com/file/d/1FYpc1O9aUtkzl3udl4q0dr7Pklv_LaWk/preview"
+              title="Hào Môn — Lửa &amp; Tình Yêu, Tập 2"
+              data-en-title="Hào Môn — Lửa &amp; Tình Yêu, Episode 2"
+              allow="autoplay; encrypted-media"
+              allowfullscreen
+              loading="lazy"
+            ></iframe>
+          </div>
+          <div class="ai-video-body">
+            <p class="tag">AI Video</p>
+            <h3 data-en="Hào Môn — Lửa &amp; Tình Yêu · Episode 2">Hào Môn — Lửa &amp; Tình Yêu · Tập 2</h3>
+            <p data-en="Episode 2 of the Hào Môn — Lửa &amp; Tình Yêu series.">Tập 2 của series Hào Môn — Lửa &amp; Tình Yêu.</p>
+            <a href="https://drive.google.com/file/d/1FYpc1O9aUtkzl3udl4q0dr7Pklv_LaWk/view?usp=drive_link" target="_blank" rel="noopener noreferrer" data-en="Open on Google Drive →">Mở trên Google Drive →</a>
+          </div>
+        </article>
+        <article class="ai-video-card">
+          <div class="ai-video-embed">
+            <iframe
+              src="https://drive.google.com/file/d/1QBzdXm1yRKtzW4Jx8_PuIlQ3eRJMObcn/preview"
+              title="Hào Môn — Lửa &amp; Tình Yêu, Tập 3"
+              data-en-title="Hào Môn — Lửa &amp; Tình Yêu, Episode 3"
+              allow="autoplay; encrypted-media"
+              allowfullscreen
+              loading="lazy"
+            ></iframe>
+          </div>
+          <div class="ai-video-body">
+            <p class="tag">AI Video</p>
+            <h3 data-en="Hào Môn — Lửa &amp; Tình Yêu · Episode 3">Hào Môn — Lửa &amp; Tình Yêu · Tập 3</h3>
+            <p data-en="Episode 3 of the Hào Môn — Lửa &amp; Tình Yêu series.">Tập 3 của series Hào Môn — Lửa &amp; Tình Yêu.</p>
+            <a href="https://drive.google.com/file/d/1QBzdXm1yRKtzW4Jx8_PuIlQ3eRJMObcn/view?usp=drive_link" target="_blank" rel="noopener noreferrer" data-en="Open on Google Drive →">Mở trên Google Drive →</a>
+          </div>
+        </article>
+        <article class="ai-video-card">
+          <div class="ai-video-embed">
+            <iframe
+              src="https://drive.google.com/file/d/1S_b58AS4Abd1koClU77zJVWtVBIllAxv/preview"
+              title="Hào Môn — Lửa &amp; Tình Yêu, Tập 4"
+              data-en-title="Hào Môn — Lửa &amp; Tình Yêu, Episode 4"
+              allow="autoplay; encrypted-media"
+              allowfullscreen
+              loading="lazy"
+            ></iframe>
+          </div>
+          <div class="ai-video-body">
+            <p class="tag">AI Video</p>
+            <h3 data-en="Hào Môn — Lửa &amp; Tình Yêu · Episode 4">Hào Môn — Lửa &amp; Tình Yêu · Tập 4</h3>
+            <p data-en="Episode 4 of the Hào Môn — Lửa &amp; Tình Yêu series.">Tập 4 của series Hào Môn — Lửa &amp; Tình Yêu.</p>
+            <a href="https://drive.google.com/file/d/1S_b58AS4Abd1koClU77zJVWtVBIllAxv/view?usp=drive_link" target="_blank" rel="noopener noreferrer" data-en="Open on Google Drive →">Mở trên Google Drive →</a>
+          </div>
         </article>
       </div>
     </section>
 
     <section id="certifications" class="section reveal">
-      <h2>Bằng cấp & Chứng chỉ</h2>
+      <h2 data-en="Education & certifications">Bằng cấp & Chứng chỉ</h2>
       <div class="certifications-grid">
-        <a class="cert-card cert-link" href="{{ url_for('static', filename='Tailieu/PYTHON FOR DATA ANALYTICS.pdf') }}" target="_blank" rel="noreferrer" aria-label="Xem chứng chỉ Python For Data Analytics">
+        <a class="cert-card cert-link" href="{{ url_for('static', filename='Tailieu/PYTHON FOR DATA ANALYTICS.pdf') }}" target="_blank" rel="noreferrer" aria-label="Xem chứng chỉ Python For Data Analytics" data-en-aria-label="View Python For Data Analytics certificate">
           <h3>Python For Data Analytics</h3>
           <p class="cert-meta">Datapot • 2026</p>
-          <p>Phân tích dữ liệu với Python: làm sạch, xử lý và trích xuất insight.</p>
+          <p data-en="Analyze data with Python: clean, process, and extract insights.">Phân tích dữ liệu với Python: làm sạch, xử lý và trích xuất insight.</p>
         </a>
-        <a class="cert-card cert-link" href="{{ url_for('static', filename='Tailieu/QUERYING DATAWITH MICROSOFTT-SQL.pdf') }}" target="_blank" rel="noreferrer" aria-label="Xem chứng chỉ Querying Data With Microsoft T-SQL">
+        <a class="cert-card cert-link" href="{{ url_for('static', filename='Tailieu/QUERYING DATAWITH MICROSOFTT-SQL.pdf') }}" target="_blank" rel="noreferrer" aria-label="Xem chứng chỉ Querying Data With Microsoft T-SQL" data-en-aria-label="View Querying Data With Microsoft T-SQL certificate">
           <h3>Querying Data With Microsoft T-SQL</h3>
           <p class="cert-meta">Datapot • 2025</p>
-          <p>Truy vấn và xử lý dữ liệu hiệu quả bằng Microsoft T-SQL.</p>
+          <p data-en="Query and manage data effectively using Microsoft T-SQL.">Truy vấn và xử lý dữ liệu hiệu quả bằng Microsoft T-SQL.</p>
         </a>
-        <a class="cert-card cert-link" href="{{ url_for('static', filename='Tailieu/MICROSOFTPOWERBIDATAANALYST.pdf') }}" target="_blank" rel="noreferrer" aria-label="Xem chứng chỉ Microsoft Power BI Data Analyst">
+        <a class="cert-card cert-link" href="{{ url_for('static', filename='Tailieu/MICROSOFTPOWERBIDATAANALYST.pdf') }}" target="_blank" rel="noreferrer" aria-label="Xem chứng chỉ Microsoft Power BI Data Analyst" data-en-aria-label="View Microsoft Power BI Data Analyst certificate">
           <h3>Microsoft Power BI Data Analyst</h3>
           <p class="cert-meta">Datapot • 2025</p>
-          <p>Thiết kế báo cáo và dashboard trực quan phục vụ ra quyết định.</p>
+          <p data-en="Build reports and dashboards that support data-informed decisions.">Thiết kế báo cáo và dashboard trực quan phục vụ ra quyết định.</p>
         </a>
-        <a class="cert-card cert-link" href="{{ url_for('static', filename='Tailieu/POWER BI ADVANCED DATA MODELING AND VISUALIZATION.pdf') }}" target="_blank" rel="noreferrer" aria-label="Xem chứng chỉ Power BI Advanced Data Modeling and Visualization">
+        <a class="cert-card cert-link" href="{{ url_for('static', filename='Tailieu/POWER BI ADVANCED DATA MODELING AND VISUALIZATION.pdf') }}" target="_blank" rel="noreferrer" aria-label="Xem chứng chỉ Power BI Advanced Data Modeling and Visualization" data-en-aria-label="View Power BI Advanced Data Modeling and Visualization certificate">
           <h3>Power BI Advanced Data Modeling and Visualization</h3>
           <p class="cert-meta">Datapot • 2026</p>
-          <p>Mô Hình Dữ Liệu Nâng Cao và Trực Quan Hóa trong Power BI.</p>
+          <p data-en="Advanced data modeling and visualization in Power BI.">Mô Hình Dữ Liệu Nâng Cao và Trực Quan Hóa trong Power BI.</p>
         </a>
-        <a class="cert-card cert-link" href="{{ url_for('static', filename='Tailieu/AZURE DATAFUNDAMENTALS.pdf') }}" target="_blank" rel="noreferrer" aria-label="Xem chứng chỉ Azure Data Fundamentals">
+        <a class="cert-card cert-link" href="{{ url_for('static', filename='Tailieu/AZURE DATAFUNDAMENTALS.pdf') }}" target="_blank" rel="noreferrer" aria-label="Xem chứng chỉ Azure Data Fundamentals" data-en-aria-label="View Azure Data Fundamentals certificate">
           <h3>Azure Data Fundamentals</h3>
           <p class="cert-meta">Datapot • 2025</p>
-          <p>Nền tảng dữ liệu và hệ sinh thái Azure cho phân tích dữ liệu.</p>
+          <p data-en="Data fundamentals and the Azure ecosystem for analytics.">Nền tảng dữ liệu và hệ sinh thái Azure cho phân tích dữ liệu.</p>
         </a>
-        <a class="cert-card cert-link" href="{{ url_for('static', filename='Tailieu/Foundations Data, Data, Everywhere.pdf') }}" target="_blank" rel="noreferrer" aria-label="Xem chứng chỉ Foundations: Data, Data, Everywhere">
+        <a class="cert-card cert-link" href="{{ url_for('static', filename='Tailieu/Foundations Data, Data, Everywhere.pdf') }}" target="_blank" rel="noreferrer" aria-label="Xem chứng chỉ Foundations: Data, Data, Everywhere" data-en-aria-label="View Foundations: Data, Data, Everywhere certificate">
           <h3>Foundations: Data, Data, Everywhere</h3>
           <p class="cert-meta">Google • Coursera • 2026</p>
-          <p>Nền tảng cơ bản về dữ liệu: vai trò của dữ liệu, quy trình phân tích và tư duy data-driven.</p>
+          <p data-en="Learn data fundamentals, the analytics process, and data-driven thinking.">Nền tảng cơ bản về dữ liệu: vai trò của dữ liệu, quy trình phân tích và tư duy data-driven.</p>
         </a>
-        <a class="cert-card cert-link" href="{{ url_for('static', filename='Tailieu/Ask Questions to Make Data-Driven Decisions.pdf') }}" target="_blank" rel="noreferrer" aria-label="Xem chứng chỉ Ask Questions to Make Data-Driven Decisions">
+        <a class="cert-card cert-link" href="{{ url_for('static', filename='Tailieu/Ask Questions to Make Data-Driven Decisions.pdf') }}" target="_blank" rel="noreferrer" aria-label="Xem chứng chỉ Ask Questions to Make Data-Driven Decisions" data-en-aria-label="View Ask Questions to Make Data-Driven Decisions certificate">
           <h3>Ask Questions to Make Data-Driven Decisions</h3>
           <p class="cert-meta">Google • Coursera • 2026</p>
-          <p>Học cách đặt câu hỏi hiệu quả, xác định vấn đề kinh doanh và ra quyết định dựa trên dữ liệu.</p>
+          <p data-en="Learn to ask effective questions, define business problems, and make data-informed decisions.">Học cách đặt câu hỏi hiệu quả, xác định vấn đề kinh doanh và ra quyết định dựa trên dữ liệu.</p>
         </a>
-        <a class="cert-card cert-link" href="{{ url_for('static', filename='Tailieu/Prepare Data for Exploration.pdf') }}" target="_blank" rel="noreferrer" aria-label="Xem chứng chỉ Prepare Data for Exploration">
+        <a class="cert-card cert-link" href="{{ url_for('static', filename='Tailieu/Prepare Data for Exploration.pdf') }}" target="_blank" rel="noreferrer" aria-label="Xem chứng chỉ Prepare Data for Exploration" data-en-aria-label="View Prepare Data for Exploration certificate">
           <h3>Prepare Data for Exploration</h3>
           <p class="cert-meta">Google • Coursera • 2026</p>
-          <p>Chuẩn bị và thu thập dữ liệu: làm sạch, tổ chức và khám phá dữ liệu cho phân tích.</p>
+          <p data-en="Prepare data for analysis through collection, cleaning, organization, and exploration.">Chuẩn bị và thu thập dữ liệu: làm sạch, tổ chức và khám phá dữ liệu cho phân tích.</p>
         </a>
       </div>
     </section>
 
     <section id="experience" class="section experience reveal">
-      <h2>Kinh Nghiệm</h2>
-      <p class="experience-lead">
-        Hành trình từ <strong>Data Science</strong>, QA đến sản xuất nội dung <strong>AI Video</strong> —
-        kết hợp phân tích dữ liệu, sáng tạo và marketing để tạo giá trị thực tế cho doanh nghiệp.
+      <h2 data-en="Experience & education">Kinh Nghiệm</h2>
+      <p class="experience-lead" data-en="My experience spans &lt;strong&gt;Data Science&lt;/strong&gt;, QA, &lt;strong&gt;AI video production&lt;/strong&gt;, and livestream operations — combining analytics, creativity, and operational skills to create business value.">
+        Hành trình từ <strong>Data Science</strong>, QA, sản xuất nội dung <strong>AI Video</strong> đến vận hành livestream —
+        kết hợp phân tích dữ liệu, sáng tạo và vận hành để tạo giá trị thực tế cho doanh nghiệp.
       </p>
       <ol class="experience-timeline">
         <li class="experience-item experience-item--current">
           <article class="experience-card experience-card--current">
             <div class="experience-meta">
-              <time class="experience-date" datetime="2026-08">08/2026 – Hiện tại</time>
-              <span class="experience-tag experience-tag--intern">Thực tập</span>
-              <span class="experience-tag experience-tag--current">Đang làm</span>
+              <time class="experience-date" datetime="2026-10-01" data-en="Oct 1, 2026 – Present">01/10/2026 – Hiện tại</time>
+              <span class="experience-tag experience-tag--intern" data-en="Probation">Thử việc</span>
+              <span class="experience-tag experience-tag--current" data-en="Current">Đang làm</span>
+            </div>
+            <h3 class="experience-role" data-en="Livestream Operations Associate">Nhân viên vận hành livestream</h3>
+            <p class="experience-company">SAYNAMA FOODS</p>
+            <div class="experience-skills" aria-label="Kỹ năng liên quan" data-en-aria-label="Related skills">
+              <span data-en="Livestream staff scheduling">Xếp ca nhân sự live</span>
+              <span data-en="Attendance &amp; payroll">Chấm công &amp; tính lương</span>
+              <span>Adobe Photoshop</span>
+              <span data-en="Livestream studio setup">Set up phòng live</span>
+              <span data-en="Technical troubleshooting">Xử lý sự cố kỹ thuật</span>
+            </div>
+            <ul class="experience-highlights">
+              <li data-en="Managed livestream staffing by scheduling shifts, tracking attendance, and preparing payroll calculations.">Quản lý nhân sự livestream: sắp xếp ca làm việc, theo dõi ngày công và tổng hợp dữ liệu tính lương.</li>
+              <li data-en="Designed livestream backgrounds in Adobe Photoshop based on creative concepts and brand requirements.">Thiết kế background livestream bằng Adobe Photoshop theo concept và yêu cầu thương hiệu.</li>
+              <li data-en="Set up the livestream room, arranged equipment, and checked the system before each session.">Set up phòng livestream, bố trí thiết bị và kiểm tra hệ thống trước mỗi buổi live.</li>
+              <li data-en="Monitored and resolved technical issues with livestream equipment during operations.">Theo dõi và xử lý sự cố kỹ thuật liên quan đến thiết bị livestream trong quá trình vận hành.</li>
+            </ul>
+          </article>
+        </li>
+        <li class="experience-item">
+          <article class="experience-card">
+            <div class="experience-meta">
+              <time class="experience-date" datetime="2026-08" data-en="08/2026 – 09/2026">08/2026 – 09/2026</time>
+              <span class="experience-tag experience-tag--intern" data-en="Internship">Thực tập</span>
             </div>
             <h3 class="experience-role">AI Video Intern</h3>
             <p class="experience-company">SAYNAMA FOODS</p>
-            <div class="experience-skills" aria-label="Kỹ năng liên quan">
+            <div class="experience-skills" aria-label="Kỹ năng liên quan" data-en-aria-label="Related skills">
               <span>AI Video</span>
               <span>Prompt Engineering</span>
               <span>Content Marketing</span>
               <span>Video Editing</span>
             </div>
             <ul class="experience-highlights">
-              <li>Sản xuất và phát triển nội dung <strong>video AI</strong> phục vụ truyền thông, marketing của công ty.</li>
-              <li>Dùng công cụ AI tạo video, hình ảnh và hỗ trợ sáng tạo để xây dựng concept, visual và video theo brief.</li>
-              <li>Ứng dụng <strong>Prompt Engineering</strong> để giữ nhất quán nhân vật, bối cảnh, phong cách và thông điệp thương hiệu.</li>
-              <li>Phối hợp team lên ý tưởng, triển khai, chỉnh sửa video theo định hướng thương hiệu SAYNAMA.</li>
-              <li>Hậu kỳ: cắt dựng, ghép cảnh, hiệu ứng, âm thanh, phụ đề và tối ưu nội dung cho mạng xã hội.</li>
-              <li>Chủ động nghiên cứu công nghệ AI mới; kết hợp <strong>AI + Video Production + Content Marketing</strong> để nâng chất lượng và tốc độ sản xuất.</li>
+              <li data-en="Produced and developed &lt;strong&gt;AI video content&lt;/strong&gt; for the company’s communications and marketing.">Sản xuất và phát triển nội dung <strong>video AI</strong> phục vụ truyền thông, marketing của công ty.</li>
+              <li data-en="Used AI tools for video, image generation, and creative support to develop concepts and visuals from briefs.">Dùng công cụ AI tạo video, hình ảnh và hỗ trợ sáng tạo để xây dựng concept, visual và video theo brief.</li>
+              <li data-en="Applied &lt;strong&gt;prompt engineering&lt;/strong&gt; to maintain consistent characters, settings, style, and brand messaging.">Ứng dụng <strong>Prompt Engineering</strong> để giữ nhất quán nhân vật, bối cảnh, phong cách và thông điệp thương hiệu.</li>
+              <li data-en="Collaborated with the team to develop ideas, produce, and edit videos aligned with SAYNAMA’s brand direction.">Phối hợp team lên ý tưởng, triển khai, chỉnh sửa video theo định hướng thương hiệu SAYNAMA.</li>
+              <li data-en="Handled post-production, including cuts, effects, audio, subtitles, and social media optimization.">Hậu kỳ: cắt dựng, ghép cảnh, hiệu ứng, âm thanh, phụ đề và tối ưu nội dung cho mạng xã hội.</li>
+              <li data-en="Researched new AI technologies and combined &lt;strong&gt;AI, video production, and content marketing&lt;/strong&gt; to improve quality and production speed.">Chủ động nghiên cứu công nghệ AI mới; kết hợp <strong>AI + Video Production + Content Marketing</strong> để nâng chất lượng và tốc độ sản xuất.</li>
             </ul>
           </article>
         </li>
@@ -245,14 +357,14 @@
           <article class="experience-card">
             <div class="experience-meta">
               <time class="experience-date" datetime="2024-05/2024-10">05/2024 – 10/2024</time>
-              <span class="experience-tag">Thực tập</span>
+              <span class="experience-tag" data-en="Internship">Thực tập</span>
             </div>
             <h3 class="experience-role">QA Intern</h3>
             <p class="experience-company">Nguyen Hung Food Co., Ltd</p>
             <ul class="experience-highlights">
-              <li>Triển khai quy trình <strong>Verification / Validation</strong>, kiểm soát chất lượng trước khi sản phẩm ra thị trường.</li>
-              <li>Soạn và thực thi test case, ghi nhận defect, theo dõi xử lý đến khi đóng ticket.</li>
-              <li>Phối hợp bộ phận sản xuất để chuẩn hóa checklist QA và giảm lỗi lặp lại.</li>
+              <li data-en="Applied &lt;strong&gt;verification and validation&lt;/strong&gt; processes to ensure product quality before release.">Triển khai quy trình <strong>Verification / Validation</strong>, kiểm soát chất lượng trước khi sản phẩm ra thị trường.</li>
+              <li data-en="Wrote and executed test cases, documented defects, and tracked fixes through closure.">Soạn và thực thi test case, ghi nhận defect, theo dõi xử lý đến khi đóng ticket.</li>
+              <li data-en="Worked with production teams to standardize QA checklists and reduce recurring defects.">Phối hợp bộ phận sản xuất để chuẩn hóa checklist QA và giảm lỗi lặp lại.</li>
             </ul>
           </article>
         </li>
@@ -265,9 +377,9 @@
             <h3 class="experience-role">Sales Staff</h3>
             <p class="experience-company">GS25 Convenience Store</p>
             <ul class="experience-highlights">
-              <li>Phục vụ khách hàng, xử lý giao dịch và tình huống phát sinh trong môi trường bán lẻ tốc độ cao.</li>
-              <li>Rèn kỹ năng <strong>giao tiếp</strong>, <strong>làm việc nhóm</strong> và quản lý thời gian theo ca làm việc.</li>
-              <li>Duy trì trải nghiệm khách hàng nhất quán theo tiêu chuẩn vận hành của chuỗi cửa hàng.</li>
+              <li data-en="Served customers, processed transactions, and handled day-to-day issues in a fast-paced retail environment.">Phục vụ khách hàng, xử lý giao dịch và tình huống phát sinh trong môi trường bán lẻ tốc độ cao.</li>
+              <li data-en="Strengthened &lt;strong&gt;communication&lt;/strong&gt;, &lt;strong&gt;teamwork&lt;/strong&gt;, and time-management skills through shift work.">Rèn kỹ năng <strong>giao tiếp</strong>, <strong>làm việc nhóm</strong> và quản lý thời gian theo ca làm việc.</li>
+              <li data-en="Maintained a consistent customer experience in line with store operating standards.">Duy trì trải nghiệm khách hàng nhất quán theo tiêu chuẩn vận hành của chuỗi cửa hàng.</li>
             </ul>
           </article>
         </li>
@@ -275,14 +387,14 @@
           <article class="experience-card">
             <div class="experience-meta">
               <time class="experience-date" datetime="2026-02/2026-04">02/2026 – 04/2026</time>
-              <span class="experience-tag experience-tag--project">Dự án</span>
+              <span class="experience-tag experience-tag--project" data-en="Project">Dự án</span>
             </div>
-            <h3 class="experience-role">Thành viên dự án Shopee</h3>
+            <h3 class="experience-role" data-en="Shopee Project Team Member">Thành viên dự án Shopee</h3>
             <p class="experience-company">Bell Systems 24</p>
             <ul class="experience-highlights">
-              <li>Tham gia triển khai dự án vận hành liên quan nền tảng <strong>Shopee</strong> tại doanh nghiệp đối tác.</li>
-              <li>Phối hợp nhóm nội bộ, theo dõi tiến độ công việc và hỗ trợ xử lý yêu cầu vận hành hàng ngày.</li>
-              <li>Áp dụng tư duy phân tích để đề xuất cải thiện quy trình và giảm sai sót trong vận hành.</li>
+              <li data-en="Contributed to an operations project involving the <strong>Shopee</strong> platform at a partner company.">Tham gia triển khai dự án vận hành liên quan nền tảng <strong>Shopee</strong> tại doanh nghiệp đối tác.</li>
+              <li data-en="Coordinated with internal teams, tracked progress, and supported daily operational requests.">Phối hợp nhóm nội bộ, theo dõi tiến độ công việc và hỗ trợ xử lý yêu cầu vận hành hàng ngày.</li>
+              <li data-en="Applied analytical thinking to suggest process improvements and reduce operational errors.">Áp dụng tư duy phân tích để đề xuất cải thiện quy trình và giảm sai sót trong vận hành.</li>
             </ul>
           </article>
         </li>
@@ -290,14 +402,14 @@
           <article class="experience-card">
             <div class="experience-meta">
               <time class="experience-date" datetime="2021/2025">2021 – 2025</time>
-              <span class="experience-tag experience-tag--edu">Học vấn</span>
+              <span class="experience-tag experience-tag--edu" data-en="Education">Học vấn</span>
             </div>
-            <h3 class="experience-role">Cử nhân Data Science</h3>
-            <p class="experience-company">HUFLIT — TP. Hồ Chí Minh</p>
+            <h3 class="experience-role" data-en="B.S. in Data Science">Cử nhân Data Science</h3>
+            <p class="experience-company" data-en="HUFLIT — Ho Chi Minh City">HUFLIT — TP. Hồ Chí Minh</p>
             <ul class="experience-highlights">
-              <li>Hoàn thành chương trình <strong>Data Science</strong> với các môn nền tảng: thống kê, ML, trực quan hóa dữ liệu.</li>
-              <li>Thực hiện dự án thực tế: phân tích doanh thu, dự đoán churn, quản lý phân phối (Odoo, Python, Power BI).</li>
-              <li>Định hướng nghề nghiệp: <strong>Data Analyst</strong> / <strong>QA-QC</strong> trong môi trường doanh nghiệp.</li>
+              <li data-en="Completed a <strong>Data Science</strong> program covering statistics, machine learning, and data visualization.">Hoàn thành chương trình <strong>Data Science</strong> với các môn nền tảng: thống kê, ML, trực quan hóa dữ liệu.</li>
+              <li data-en="Completed applied projects in revenue analysis, churn prediction, and distribution management using Odoo, Python, and Power BI.">Thực hiện dự án thực tế: phân tích doanh thu, dự đoán churn, quản lý phân phối (Odoo, Python, Power BI).</li>
+              <li data-en="Career interests: <strong>Data Analyst</strong> and <strong>QA/QC</strong> roles in business environments.">Định hướng nghề nghiệp: <strong>Data Analyst</strong> / <strong>QA-QC</strong> trong môi trường doanh nghiệp.</li>
             </ul>
           </article>
         </li>
@@ -305,8 +417,8 @@
     </section>
 
     <section id="contact" class="section reveal">
-      <h2>Kết nối với tôi</h2>
-      <p class="contact-lead">
+      <h2 data-en="Get in touch">Kết nối với tôi</h2>
+      <p class="contact-lead" data-en="I am open to opportunities in &lt;strong&gt;Data Analytics&lt;/strong&gt;, &lt;strong&gt;QA/QC&lt;/strong&gt;, and related fields. Feel free to reach out through the channels below.">
         Sẵn sàng cho cơ hội <strong>Data Analyst</strong>, <strong>QA/QC</strong> hoặc vị trí liên quan đến phân tích dữ liệu.
         Liên hệ trực tiếp qua các kênh bên dưới.
       </p>
@@ -330,7 +442,7 @@
             </svg>
           </span>
           <span class="contact-body">
-            <span class="contact-label">Điện thoại</span>
+            <span class="contact-label" data-en="Phone">Điện thoại</span>
             <span class="contact-value">0363 572 302</span>
           </span>
         </a>
@@ -345,7 +457,7 @@
             <span class="contact-value">Phạm Gia Bảo</span>
           </span>
         </a>
-        <a class="contact-item contact-item--maps" href="https://www.google.com/maps/search/?api=1&amp;query=289+H%E1%BB%93ng+L%E1%BA%A1c,+T%C3%A2n+B%C3%ACnh,+Th%C3%A0nh+ph%E1%BB%91+H%E1%BB%93+Ch%C3%AD+Minh" target="_blank" rel="noopener noreferrer" aria-label="Mở địa chỉ trên Google Maps">
+        <a class="contact-item contact-item--maps" href="https://www.google.com/maps/search/?api=1&amp;query=Th%C3%A0nh+ph%E1%BB%91+H%E1%BB%93+Ch%C3%AD+Minh" target="_blank" rel="noopener noreferrer" aria-label="Mở Thành phố Hồ Chí Minh trên Google Maps" data-en-aria-label="Open Ho Chi Minh City in Google Maps">
           <span class="contact-icon" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
               <path d="M12 21s7-4.5 7-11a7 7 0 1 0-14 0c0 6.5 7 11 7 11z"/>
@@ -353,8 +465,8 @@
             </svg>
           </span>
           <span class="contact-body">
-            <span class="contact-label">Địa chỉ</span>
-            <span class="contact-value">1/8 Tân Thành, Tân Phú, TP. Hồ Chí Minh</span>
+            <span class="contact-label" data-en="Location">Địa chỉ</span>
+            <span class="contact-value" data-en="Ho Chi Minh City, Vietnam">TP. Hồ Chí Minh, Việt Nam</span>
           </span>
         </a>
       </div>
