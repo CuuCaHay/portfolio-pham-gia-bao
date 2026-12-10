@@ -676,6 +676,23 @@ body:not(.light) .btn-primary {
   text-underline-offset: 3px;
 }
 
+.ai-videos-drive-link {
+  margin: 20px 0 0;
+  text-align: center;
+}
+
+.ai-videos-drive-link a {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.ai-videos-drive-link a:hover,
+.ai-videos-drive-link a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .experience-timeline {
   position: relative;
   display: flex;
