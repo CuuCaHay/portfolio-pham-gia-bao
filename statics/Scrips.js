@@ -22,6 +22,7 @@ if ("IntersectionObserver" in window) {
 
 const themeToggle = document.getElementById("themeToggle");
 const languageToggle = document.getElementById("languageToggle");
+const themeColorMeta = document.querySelector('meta[name="theme-color"]');
 const THEME_KEY = "portfolio-theme";
 const LANGUAGE_KEY = "portfolio-language";
 
@@ -42,6 +43,10 @@ const applyTheme = (theme) => {
       "aria-label",
       document.documentElement.lang === "en" ? "Switch to light mode" : "Chuyển sang chế độ sáng"
     );
+  }
+
+  if (themeColorMeta) {
+    themeColorMeta.setAttribute("content", theme === "light" ? "#f5f7f4" : "#111915");
   }
 };
 
@@ -83,7 +88,9 @@ const applyLanguage = (language) => {
   });
 
   document.documentElement.lang = language;
-  document.title = isEnglish ? "Pham Gia Bao — Portfolio" : "Phạm Gia Bảo — Portfolio";
+  document.title = isEnglish
+    ? "Pham Gia Bao | AI & Digital Operations"
+    : "Phạm Gia Bảo | AI & Vận hành số";
 
   if (languageToggle) {
     languageToggle.textContent = isEnglish ? "VI" : "EN";
@@ -149,5 +156,10 @@ document.addEventListener("click", (e) => {
 });
 
 document.addEventListener("keydown", (e) => {
-  if (e.key === "Escape") closeAllProjectRolePanels();
+  if (e.key === "Escape") {
+    const openCard = document.querySelector(".project-card--role-open");
+    const projectButton = openCard ? openCard.querySelector(".project-title") : null;
+    closeAllProjectRolePanels();
+    if (projectButton) projectButton.focus();
+  }
 });
